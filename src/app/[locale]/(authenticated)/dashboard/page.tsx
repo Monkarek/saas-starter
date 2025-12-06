@@ -4,7 +4,7 @@ import { redirect } from "@/src/lib/i18n/navigation";
 import { DashboardContent } from "@/src/components/dashboard-content";
 import { Suspense } from "react";
 
-async function Dashboard({ locale }: { locale: string }) {
+export async function Dashboard({ locale }: { locale: string }) {
   const session = await auth.api.getSession({
     headers: await headers(),
   });

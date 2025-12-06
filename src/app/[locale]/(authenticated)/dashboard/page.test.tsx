@@ -26,12 +26,13 @@ mock.module("@/src/components/logout-button", () => ({
   LogoutButton: () => <button>Logout</button>,
 }));
 
-import DashboardPage from "./page";
+import { Dashboard } from "./page";
 
 
 
 test("Dashboard Page renders correctly", async () => {
-  const jsx = await DashboardPage({ params: Promise.resolve({ locale: "en" }) });
+  const jsx = await Dashboard({ locale: "en" });
+  if (!jsx) throw new Error("Dashboard returned null");
   render(jsx);
   expect(screen.getByText("Hello, Test User!")).toBeTruthy();
   expect(screen.getByText("Logout")).toBeTruthy();
