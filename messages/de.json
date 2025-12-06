@@ -1,0 +1,85 @@
+{
+  "LoginPage": {
+    "LoginTitle": "Logge dich mit deinem Account ein",
+    "companyName": "Nexor Software"
+  },
+  "LoginForm": {
+    "title": "Logge dich mit deinem Account ein",
+    "subtitle": "Gib deine E-Mail-Adresse ein, um dich anzumelden",
+    "email": "E-Mail",
+    "emailPlaceholder": "m@beispiel.com",
+    "password": "Passwort",
+    "forgotPassword": "Passwort vergessen?",
+    "loginButton": "Anmelden",
+    "loggingIn": "Anmeldung läuft…",
+    "noAccount": "Noch kein Konto?",
+    "signUpLink": "Registrieren"
+  },
+  "SignupForm": {
+    "title": "Neues Konto erstellen",
+    "subtitle": "Gib eine E-Mail-Adresse ein, um ein Konto zu registrieren",
+    "name": "Name",
+    "namePlaceholder": "Dein Name",
+    "email": "E-Mail",
+    "emailPlaceholder": "m@beispiel.com",
+    "password": "Passwort",
+    "signUpButton": "Registrieren",
+    "hasAccount": "Bereits ein Konto?",
+    "loginLink": "Anmelden",
+    "privacyCheckbox": "Ich habe die Datenschutzerklärung gelesen und akzeptiere diese",
+    "termsCheckbox": "Ich habe die Nutzungsbedingungen gelesen und akzeptiere diese",
+    "privacyPolicyLink": "Datenschutzerklärung",
+    "termsOfUseLink": "Nutzungsbedingungen",
+    "agreeToTermsError": "Sie müssen der Datenschutzerklärung und den Nutzungsbedingungen zustimmen, um fortzufahren"
+  },
+  "ResetPasswordForm": {
+    "title": "Passwort zurücksetzen",
+    "subtitle": "Gib die E-Mail-Adresse deines Kontos ein. Wir senden dir einen Bestätigungscode.",
+    "emailLabel": "E-Mail-Adresse",
+    "emailPlaceholder": "name@beispiel.com",
+    "sendCodeButton": "Bestätigungscode senden",
+    "rememberPassword": "Passwort wieder eingefallen?",
+    "signInLink": "Anmelden",
+    "verifyTitle": "Bestätigen und Passwort zurücksetzen",
+    "verifySubtitle": "Gib den Bestätigungscode ein, der an {email} gesendet wurde, und erstelle ein neues Passwort.",
+    "yourEmail": "deine E-Mail-Adresse",
+    "verificationCode": "Bestätigungscode",
+    "newPassword": "Neues Passwort",
+    "newPasswordPlaceholder": "Neues Passwort eingeben",
+    "confirmPassword": "Passwort bestätigen",
+    "confirmPasswordPlaceholder": "Neues Passwort bestätigen",
+    "resetPasswordButton": "Passwort zurücksetzen",
+    "didntReceiveCode": "Code nicht erhalten?",
+    "resendCode": "Code erneut senden"
+  },
+  "VerifyEmailForm": {
+    "title": "E-Mail bestätigen",
+    "subtitle": "Bestätige deine E-Mail:",
+    "enterCode": "Gib den 6-stelligen Code ein, den wir an dein Postfach gesendet haben.",
+    "verificationCode": "Bestätigungscode",
+    "verifyButton": "E-Mail bestätigen",
+    "verifying": "Wird bestätigt…",
+    "sendingCode": "Code wird gesendet…",
+    "resendCode": "Bestätigungscode erneut senden",
+    "wrongEmail": "Falsche E-Mail eingegeben?",
+    "signUpAgain": "Erneut registrieren"
+  },
+  "CookieConsent": {
+    "description": "Wir verwenden Tracking-Cookies, um zu verstehen, wie Sie unsere Website nutzen und die Erfahrung zu verbessern.",
+    "trackingNotice": "Nur essenzielle und Tracking-Cookies. Keine Marketing-Cookies.",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen"
+  },
+  "CookieSettings": {
+    "title": "Cookie-Einstellungen",
+    "description": "Verwalte deine Cookie-Präferenzen",
+    "essentialTitle": "Essenzielle Cookies",
+    "essentialDescription": "Diese Cookies sind notwendig, damit die Website ordnungsgemäß funktioniert und können nicht deaktiviert werden.",
+    "essentialLabel": "Essenzielle Cookies (immer aktiviert)",
+    "trackingTitle": "Tracking-Cookies",
+    "trackingDescription": "Diese Cookies helfen uns zu verstehen, wie du unsere Website nutzt und die Erfahrung zu verbessern.",
+    "trackingLabel": "Tracking-Cookies erlauben",
+    "save": "Einstellungen speichern",
+    "cancel": "Abbrechen"
+  }
+}

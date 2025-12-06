@@ -1,0 +1,85 @@
+{
+  "LoginPage": {
+    "LoginTitle": "Login to your account",
+    "companyName": "Nexor Software"
+  },
+  "LoginForm": {
+    "title": "Login to your account",
+    "subtitle": "Enter your email below to login to your account",
+    "email": "Email",
+    "emailPlaceholder": "m@example.com",
+    "password": "Password",
+    "forgotPassword": "Forgot your password?",
+    "loginButton": "Login",
+    "loggingIn": "Logging in…",
+    "noAccount": "Don't have an account?",
+    "signUpLink": "Sign up"
+  },
+  "SignupForm": {
+    "title": "Register a new account",
+    "subtitle": "Enter an email to register an account for",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "m@example.com",
+    "password": "Password",
+    "signUpButton": "Sign up",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Login",
+    "privacyCheckbox": "I have read the Privacy Policy and accept it",
+    "termsCheckbox": "I have read the Terms of Use and accept them",
+    "privacyPolicyLink": "Privacy Policy",
+    "termsOfUseLink": "Terms of Use",
+    "agreeToTermsError": "You must accept the Privacy Policy and Terms of Use to continue"
+  },
+  "ResetPasswordForm": {
+    "title": "Reset Password",
+    "subtitle": "Enter the email address associated with your account. We'll send you a verification code.",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.com",
+    "sendCodeButton": "Send Verification Code",
+    "rememberPassword": "Remember your password?",
+    "signInLink": "Sign in",
+    "verifyTitle": "Verify and Reset Password",
+    "verifySubtitle": "Enter the verification code sent to {email} and create a new password.",
+    "yourEmail": "your email address",
+    "verificationCode": "Verification Code",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "resetPasswordButton": "Reset Password",
+    "didntReceiveCode": "Didn't receive the code?",
+    "resendCode": "Resend code"
+  },
+  "VerifyEmailForm": {
+    "title": "Verify Your Email",
+    "subtitle": "Verify your email:",
+    "enterCode": "Enter the 6-digit code we sent to your inbox.",
+    "verificationCode": "Verification Code",
+    "verifyButton": "Verify Email",
+    "verifying": "Verifying…",
+    "sendingCode": "Sending code…",
+    "resendCode": "Resend verification code",
+    "wrongEmail": "Entered the wrong email?",
+    "signUpAgain": "Sign up again"
+  },
+  "CookieConsent": {
+    "description": "We use tracking cookies to understand how you use our website and improve your experience.",
+    "trackingNotice": "Only essential and tracking cookies. No marketing cookies.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "CookieSettings": {
+    "title": "Cookie Settings",
+    "description": "Manage your cookie preferences",
+    "essentialTitle": "Essential Cookies",
+    "essentialDescription": "These cookies are necessary for the website to function properly and cannot be disabled.",
+    "essentialLabel": "Essential Cookies (always enabled)",
+    "trackingTitle": "Tracking Cookies",
+    "trackingDescription": "These cookies help us understand how you use our website and improve your experience.",
+    "trackingLabel": "Allow tracking cookies",
+    "save": "Save Settings",
+    "cancel": "Cancel"
+  }
+}
