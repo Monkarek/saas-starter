@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SaaS Starter Template
 
-## Getting Started
+A Next.js 16 starter template for building SaaS applications. Includes authentication, database integration, and internationalization out of the box.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Core
+- **[Next.js 16](https://nextjs.org/)** - React framework with App Router
+- **[React 19](https://react.dev/)** - Library for building user interfaces
+- **[TypeScript](https://www.typescriptlang.org/)** - Static type definitions for JavaScript
+- **[Bun](https://bun.sh/)** - Fast JavaScript runtime and package manager
+
+### UI
+- **[Tailwind CSS v4](https://tailwindcss.com/)** - Utility-first CSS styling framework
+- **[Shadcn/ui](https://ui.shadcn.com/)** - Re-usable components built with Radix UI
+- **[Lucide Icons](https://lucide.dev/)** - Clean and consistent icon library
+- **[next-intl](https://next-intl-docs.vercel.app/)** - Internationalization for Next.js apps
+
+### Backend & Data
+- **[Better Auth](https://better-auth.com/)** - Comprehensive authentication and session management
+- **[Drizzle ORM](https://orm.drizzle.team/)** - Type-safe database ORM
+- **[Turso](https://turso.tech/)** - Edge-ready distributed SQLite database
+- **[Resend](https://resend.com/)** - Email API for developers
+- **[Zod](https://zod.dev/)** - TypeScript schema validation library
+
+### Tools
+- **[PostHog](https://posthog.com/)** - Product analytics and feature flags
+- **[Husky](https://typicode.github.io/husky/)** - Git hooks for code quality
+- **[Lint-staged](https://github.com/lint-staged/lint-staged)** - Run linters on git staged files
+
+## Using this Template
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <repo-url> my-saas-app
+   cd my-saas-app
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   bun install
+   ```
+
+3. **Configure Environment**
+
+   Copy the example environment file:
+   
+   ```bash
+   cp .env.example .env
+   ```
+
+   Fill in the required variables in `.env`:
+   - `BETTER_AUTH_SECRET`: Generate a secret for session management.
+   - `BETTER_AUTH_URL`: Your base URL (e.g., `http://localhost:3000`).
+   - `TURSO_DATABASE_URL` & `TURSO_AUTH_TOKEN`: Your database credentials.
+   - `RESEND_API_KEY`: Your email service API key.
+
+4. **Setup Database**
+
+   Push the schema to your database:
+
+   ```bash
+   bunx drizzle-kit push
+   ```
+
+5. **Start Development**
+
+   ```bash
+   bun dev
+   ```
+
+## Project Structure
+
+```
+├── src
+│   ├── app          # App Router pages and layouts
+│   ├── components   # UI components
+│   ├── db           # Database schema and migrations
+│   ├── lib          # Utilities and configuration
+│   └── messages     # Translation files
+├── public           # Static assets
+└── ...
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## License
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open source and available under the [MIT License](LICENSE).
